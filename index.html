@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>STEM</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #9370DB;
+      color: #222;
+      transition: 0.4s;
+    }
+
+    body.dark {
+      background: #121212;
+      color: #f0f0f0;
+    }
+
+    header {
+      background: linear-gradient(to right, #2A2F4A);
+      color: #2A2F4A;
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #FFDB58;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #90e0ef;
+    }
+
+    #toggle-dark {
+      position: fixed;
+      top: 10px;
+      right: 20px;
+      padding: 6px 12px;
+      background: #0077b6;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    section {
+      padding: 40px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      max-width: 350px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .dark .card {
+      background-color: #1e1e1e;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .video-container {
+      text-align: center;
+      margin: 40px;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 600px;
+      height: 340px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: #FFDB58;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      section {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button id="toggle-dark">🌙 Dark Mode</button>
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to STEM</title>
+</head>
+<body>
+    <div style="background-image: url('lemon.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; height: 150px; color: white; text-align: center; padding: 50px;">
+        <h1>Welcome to STEM</h1>
+        <p>Science, Technology, Engineering & Math for Students</p>
+    </div>
+</body>
+</html>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cheese 2.html">About</a>
+    <a href="#video">Video</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="science">
+    <div class="card">
+      <img src="cat sc 2.jpg" alt="Science" />
+      <h2>Science</h2>
+      <p>Explore the natural world with chemistry, biology, and physics!</p>
+	
+    </div>
+    <div class="card">
+      <img src="coding cat.jpg" alt="Technology" />
+      <h2>Technology</h2>
+      <p>Code, create, and innovate with the latest in tech and AI.</p>
+    </div>
+    <div class="card">
+      <img src="cat tech 4.jpg" alt="Engineering" />
+      <h2>Engineering</h2>
+      <p>Design solutions with creativity and real-world problem-solving.</p>
+    </div>
+    <div class="card">
+      <img src="math 1.jpg" alt="Math" />
+      <h2>Mathematics</h2>
+      <p>Crack patterns, puzzles, and unlock logic and strategy skills.</p>
+    </div>
+  </section>
+
+  <div class="video-container" id="video">
+    <h2>Why STEM is the Future 🔬💡</h2>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/5GWhwUN9iaY?si=6ayYAjB33lgRp4MJ" picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+  <section id="contact">
+    <h2 style="text-align: center;">Contact Us</h2>
+    <form style="max-width: 500px; margin: auto;">
+      <label>Name:</label><br>
+      <input type="text" style="width: 100%; padding: 10px; margin: 10px 0;"><br>
+      <label>Email:</label><br>
+      <input type="email" style="width: 100%; padding: 10px; margin: 10px 0;"><br>
+      <label>Message:</label><br>
+      <textarea rows="4" style="width: 100%; padding: 10px; margin: 10px 0;"></textarea><br>
+      <button type="submit" style="padding: 10px 20px; background: #00b4d8; color: white; border: none; border-radius: 6px;">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 STEM Vibes. Built for the next-gen creators.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('toggle-dark');
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      toggle.textContent = document.body.classList.contains('dark') ? '☀️ Light Mode' : '🌙 Dark Mode';
+    });
+  </script>
+
+</body>
+</html>
